@@ -1,0 +1,430 @@
+```html
+<div class="min-h-screen overflow-hidden bg-[#08090a] text-zinc-100">
+
+  <!-- Ambient background -->
+  <div
+    class="pointer-events-none fixed -right-40 top-20 h-[520px] w-[520px] rounded-full
+           bg-violet-500/[0.08] blur-[140px]">
+  </div>
+
+  <div
+    class="pointer-events-none fixed -left-40 bottom-0 h-[480px] w-[480px] rounded-full
+           bg-blue-500/[0.06] blur-[140px]">
+  </div>
+
+  <!-- Main -->
+  <main
+    class="relative z-10 mx-auto grid max-w-7xl
+           grid-cols-1 items-center gap-12 px-6 py-20
+           lg:min-h-[680px] lg:grid-cols-2 lg:px-12">
+
+    <!-- LEFT -->
+    <section>
+
+      <!-- Small identity -->
+      <div class="mb-7 flex items-center gap-3">
+
+        <span
+          class="h-2 w-2 rounded-full bg-violet-500
+                 shadow-[0_0_18px_rgba(139,92,246,.9)]">
+        </span>
+
+        <span
+          class="text-[10px] font-medium uppercase
+                 tracking-[.35em] text-violet-400">
+          frame / vault
+        </span>
+
+        <span class="text-[10px] text-zinc-700">/</span>
+
+        <span
+          class="text-[10px] uppercase tracking-[.25em] text-zinc-600">
+          error 404
+        </span>
+
+      </div>
+
+
+      <!-- 404 -->
+      <div
+        class="flex items-center justify-center
+               text-[145px] font-semibold leading-[.72]
+               tracking-[-18px] text-zinc-200
+               sm:text-[190px]
+               lg:justify-start lg:text-[230px]">
+
+        <span>4</span>
+
+        <!-- Cinematic 0 -->
+        <span
+          class="relative mx-2 flex h-[.72em] w-[.72em]
+                 items-center justify-center overflow-hidden
+                 rounded-[38%]
+                 border border-white/10
+                 bg-zinc-950
+                 shadow-[0_0_80px_rgba(139,92,246,.18)]">
+
+          <!-- Gradient -->
+          <span
+            class="absolute inset-0
+                   bg-gradient-to-br
+                   from-violet-500/30
+                   via-blue-500/10
+                   to-transparent">
+          </span>
+
+          <!-- Inner ring -->
+          <span
+            class="absolute h-[58%] w-[58%]
+                   rounded-full
+                   border-[10px] border-zinc-800
+                   shadow-[inset_0_0_30px_rgba(139,92,246,.15)]">
+          </span>
+
+          <!-- Film holes -->
+          <span
+            class="absolute left-[18%] top-[18%]
+                   h-3 w-3 rounded-full bg-zinc-950">
+          </span>
+
+          <span
+            class="absolute right-[18%] top-[18%]
+                   h-3 w-3 rounded-full bg-zinc-950">
+          </span>
+
+          <span
+            class="absolute bottom-[18%] left-[18%]
+                   h-3 w-3 rounded-full bg-zinc-950">
+          </span>
+
+          <span
+            class="absolute bottom-[18%] right-[18%]
+                   h-3 w-3 rounded-full bg-zinc-950">
+          </span>
+
+          <!-- Center -->
+          <span
+            class="absolute h-5 w-5 rounded-full
+                   bg-gradient-to-br
+                   from-violet-400 to-blue-500
+                   shadow-[0_0_25px_rgba(139,92,246,.55)]">
+          </span>
+
+          <!-- Orbit -->
+          <span
+            class="absolute h-[78%] w-[78%]
+                   rounded-full border border-violet-500/20">
+          </span>
+
+        </span>
+
+        <span>4</span>
+
+      </div>
+
+
+      <!-- Status -->
+      <div class="mt-10 flex items-center gap-4">
+
+        <span
+          class="h-px w-12 bg-gradient-to-r
+                 from-transparent to-violet-500/70">
+        </span>
+
+        <span
+          class="rounded-full border border-violet-500/20
+                 bg-violet-500/[0.06]
+                 px-3 py-1.5
+                 text-[9px] font-medium uppercase
+                 tracking-[.3em] text-violet-300">
+          REEL NOT FOUND
+        </span>
+
+        <span
+          class="h-px w-12 bg-gradient-to-l
+                 from-transparent to-blue-500/50">
+        </span>
+
+      </div>
+
+
+      <!-- Heading -->
+      <h1
+        class="mt-6 max-w-xl text-center text-4xl
+               font-semibold leading-[1.02]
+               tracking-[-2.5px]
+               sm:text-5xl
+               lg:text-left lg:text-6xl">
+
+        This scene
+
+        <span
+          class="block bg-gradient-to-r
+                 from-violet-400 via-violet-500 to-blue-500
+                 bg-clip-text text-transparent">
+          doesn't exist.
+        </span>
+
+      </h1>
+
+
+      <!-- Description -->
+      <p
+        class="mx-auto mt-6 max-w-md text-center
+               text-sm leading-7 text-zinc-500
+               lg:mx-0 lg:text-left lg:text-base">
+
+        Looks like this frame got lost somewhere
+        between the opening credits and the final cut.
+
+      </p>
+
+
+      <!-- Actions -->
+      <div
+        class="mt-9 flex flex-col justify-center gap-3
+               sm:flex-row lg:justify-start">
+
+        <a
+routerLink="/home"          class="group inline-flex h-12 items-center
+                 justify-center gap-3 rounded-lg
+                 bg-violet-500 px-6
+                 text-xs font-semibold text-white
+                 transition duration-300
+                 hover:-translate-y-1
+                 hover:bg-violet-400
+                 hover:shadow-[0_12px_40px_rgba(139,92,246,.25)]">
+
+          BACK TO HOME
+
+        </a>
+
+
+        <a
+routerLink="/movies"          class="group inline-flex h-12 items-center
+                 justify-center gap-3 rounded-lg
+                 border border-white/10
+                 bg-white/[0.02]
+                 px-6 text-xs font-semibold
+                 text-zinc-300
+                 transition duration-300
+                 hover:-translate-y-1
+                 hover:border-blue-500/30
+                 hover:bg-blue-500/[0.05]">
+
+          EXPLORE MOVIES
+
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- RIGHT / CREATIVE SCENE -->
+    <section
+      class="relative mx-auto h-[430px] w-full max-w-xl
+             lg:h-[500px]">
+
+      <!-- Glow -->
+      <div
+        class="absolute left-1/2 top-1/2
+               h-[380px] w-[380px]
+               -translate-x-1/2 -translate-y-1/2
+               rounded-full
+               bg-gradient-to-br
+               from-violet-500/15
+               to-blue-500/10
+               blur-[100px]">
+      </div>
+
+
+      <!-- Floating metadata -->
+      <div
+        class="absolute left-[4%] top-[8%]
+               z-30 rounded-xl
+               border border-white/10
+               bg-zinc-950/70
+               px-4 py-3
+               backdrop-blur-xl
+               shadow-2xl">
+
+        <div
+          class="flex items-center gap-2
+                 text-[8px] uppercase
+                 tracking-[.25em] text-zinc-600">
+
+          <span
+            class="h-1.5 w-1.5 rounded-full
+                   bg-violet-500">
+          </span>
+
+          SYSTEM
+
+        </div>
+
+        <div
+          class="mt-2 font-mono text-xs
+                 text-zinc-300">
+
+          FRAME_MISSING
+
+        </div>
+
+      </div>
+
+
+      <!-- Main cinematic portal -->
+      <div
+        class="absolute left-1/2 top-[46%]
+               h-[300px] w-[300px]
+               -translate-x-1/2 -translate-y-1/2">
+
+        <!-- Outer ring -->
+        <div
+          class="absolute inset-0 rounded-full
+                 border border-violet-500/20
+                 shadow-[0_0_80px_rgba(139,92,246,.12)]">
+        </div>
+
+        <!-- Rotating ring -->
+        <div
+          class="absolute inset-5 rounded-full
+                 border border-dashed
+                 border-blue-500/20
+                 animate-[spin_25s_linear_infinite]">
+        </div>
+
+        <!-- Inner -->
+        <div
+          class="absolute inset-12 rounded-full
+                 border border-white/10
+                 bg-zinc-950/80
+                 backdrop-blur-xl
+                 shadow-2xl">
+
+          <!-- Play icon -->
+          <div
+            class="absolute left-1/2 top-1/2
+                   flex h-20 w-20
+                   -translate-x-1/2
+                   -translate-y-1/2
+                   items-center justify-center
+                   rounded-full
+                   bg-gradient-to-br
+                   from-violet-500
+                   to-blue-500
+                   shadow-[0_0_50px_rgba(139,92,246,.3)]">
+
+            <span
+              class="ml-1 text-2xl text-white">
+              ▶
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <!-- Orbit dots -->
+        <span
+          class="absolute left-1/2 top-0
+                 h-2 w-2 -translate-x-1/2
+                 rounded-full bg-violet-400
+                 shadow-[0_0_15px_rgba(139,92,246,.9)]">
+        </span>
+
+        <span
+          class="absolute bottom-[12%] right-[3%]
+                 h-1.5 w-1.5 rounded-full
+                 bg-blue-400
+                 shadow-[0_0_15px_rgba(59,130,246,.9)]">
+        </span>
+
+      </div>
+
+
+      <!-- Floating card -->
+      <div
+        class="absolute bottom-[8%] right-[2%]
+               z-30 w-52 rotate-[-5deg]
+               rounded-2xl border border-white/10
+               bg-zinc-950/80 p-5
+               backdrop-blur-xl
+               shadow-2xl
+               transition duration-500
+               hover:rotate-0 hover:-translate-y-2">
+
+        <div
+          class="flex items-center justify-between">
+
+          <span
+            class="text-[8px] uppercase
+                   tracking-[.3em] text-zinc-600">
+            CURRENT TAKE
+          </span>
+
+          <span
+            class="font-mono text-[9px]
+                   text-violet-400">
+            404
+          </span>
+
+        </div>
+
+        <div
+          class="mt-5 h-px
+                 bg-gradient-to-r
+                 from-violet-500/50
+                 via-blue-500/20
+                 to-transparent">
+        </div>
+
+        <div
+          class="mt-4 font-mono text-[9px]
+                 leading-5 text-zinc-600">
+
+          location: unknown<br>
+          scene: missing<br>
+          status: <span class="text-violet-400">lost</span>
+
+        </div>
+
+      </div>
+
+
+      <!-- Film strip -->
+      <div
+        class="absolute bottom-[5%] left-[5%]
+               flex h-14 w-40
+               rotate-[8deg]
+               overflow-hidden
+               rounded-lg
+               border border-white/10
+               bg-zinc-900/80
+               opacity-70">
+
+        <div
+          class="flex w-full items-center
+                 justify-around">
+
+          <span class="h-8 w-5 rounded-sm bg-zinc-800"></span>
+          <span class="h-8 w-5 rounded-sm bg-violet-500/20"></span>
+          <span class="h-8 w-5 rounded-sm bg-zinc-800"></span>
+          <span class="h-8 w-5 rounded-sm bg-blue-500/20"></span>
+          <span class="h-8 w-5 rounded-sm bg-zinc-800"></span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+
+
+</div>

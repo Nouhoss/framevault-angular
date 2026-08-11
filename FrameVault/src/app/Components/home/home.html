@@ -1,0 +1,184 @@
+<div class="min-h-screen overflow-hidden bg-[#08090a] text-zinc-100">
+
+  <div class="pointer-events-none fixed -right-40 top-20 h-125 w-125 rounded-full bg-violet-500/[0.08] blur-[140px]">
+  </div>
+
+  <div class="pointer-events-none fixed -left-40 bottom-0 h-100 w-100 rounded-full bg-blue-500/[0.06] blur-[140px]">
+  </div>
+
+  <main class="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center px-5 py-24 lg:px-8">
+
+    <section class="grid w-full items-center gap-16 lg:grid-cols-2">
+
+      <div>
+
+        <div class="mb-6 flex items-center gap-3">
+
+          <span class="h-2 w-2 rounded-full bg-violet-500 shadow-[0_0_15px_rgba(139,92,246,.9)]"></span>
+
+          <span class="text-[10px] uppercase tracking-[.35em] text-violet-400">
+            frame / vault
+          </span>
+
+        </div>
+
+        <h1 class="max-w-2xl text-6xl font-semibold leading-[.9] tracking-[-4px] sm:text-7xl lg:text-8xl">
+          Your movies.
+
+          <span class="block bg-linear-to-r from-violet-400 via-violet-500 to-blue-500 bg-clip-text text-transparent">
+            Your world.
+          </span>
+        </h1>
+
+        <p class="mt-7 max-w-lg text-sm leading-7 text-zinc-500 sm:text-base">
+          Discover movies worth watching and products
+          inspired by the stories you love.
+        </p>
+
+        <div class="mt-9 flex flex-wrap gap-3">
+
+          <button routerLink="/movies"
+            class="cursor-pointer group inline-flex h-12 items-center gap-3 rounded-lg bg-violet-500 px-6 text-xs font-semibold text-white transition duration-300 hover:-translate-y-1 hover:bg-violet-400 hover:shadow-[0_10px_40px_rgba(139,92,246,.25)]">
+            EXPLORE MOVIES
+
+
+          </button>
+
+          <button routerLink="/products"
+            class="cursor-pointer group inline-flex h-12 items-center gap-3 rounded-lg border border-white/10 bg-white/[0.02] px-6 text-xs font-semibold text-zinc-300 transition duration-300 hover:-translate-y-1 hover:border-blue-500/30 hover:bg-blue-500/[0.05]">
+            VIEW PRODUCTS
+
+
+          </button>
+
+        </div>
+
+      </div>
+
+
+      @if (MoviesDataList.length >= 3) {
+
+      <div class="relative mx-auto h-105 w-full max-w-120">
+
+        <div
+          class="absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-linear-to-br from-violet-500/20 to-blue-500/10 blur-[80px]">
+        </div>
+
+
+        <div
+          class="absolute left-[8%] top-[15%] z-10 h-70 w-42 rotate-[-10deg] overflow-hidden rounded-2xl border border-white/10 bg-zinc-900 shadow-2xl transition-all duration-500 hover:z-30 hover:-translate-y-4 hover:rotate-[-4deg] hover:scale-105 hover:border-violet-500/40">
+
+          <img [src]="'https://image.tmdb.org/t/p/w500' + MoviesDataList[0].poster_path" [alt]="MoviesDataList[0].name"
+            class="absolute inset-0 h-full w-full object-cover opacity-80 transition duration-700 hover:scale-110" />
+
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+
+          <div class="absolute bottom-5 left-5 right-5">
+
+            <div class="flex items-center gap-2">
+
+              <span class="text-[8px] uppercase tracking-[.3em] text-violet-300">
+                01
+              </span>
+
+              <span class="text-[8px] text-zinc-600">
+                /
+              </span>
+
+              <span class="text-[8px] text-zinc-400">
+                ★ {{ MoviesDataList[0].vote_average }}
+              </span>
+
+            </div>
+
+            <h2 class="mt-2 line-clamp-2 text-2xl font-semibold leading-none tracking-[-1px]">
+              {{ MoviesDataList[0].name }}
+            </h2>
+
+            <p class="mt-2 text-[9px] uppercase tracking-[.2em] text-zinc-500">
+              {{ MoviesDataList[0].media_type }}
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div
+          class="absolute left-1/2 top-1/2 z-20 flex h-72 w-52 -translate-x-1/2 -translate-y-1/2 rotate-2 overflow-hidden rounded-3xl border border-white/15 bg-zinc-900 shadow-2xl shadow-black/70 transition-all duration-500 hover:z-30 hover:rotate-0 hover:scale-105 hover:border-violet-500/40">
+
+          <img [src]="'https://image.tmdb.org/t/p/w500' + MoviesDataList[1].poster_path" [alt]="MoviesDataList[1].name"
+            class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-700 hover:scale-110" />
+
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+
+          <div class="absolute bottom-6 left-5 right-5">
+
+            <div class="flex items-center gap-2">
+
+              <span class="text-[8px] uppercase tracking-[.3em] text-violet-300">
+                02
+              </span>
+
+              <span class="text-[8px] text-zinc-600">
+                /
+              </span>
+
+              <span class="text-[8px] text-zinc-400">
+                ★ {{ MoviesDataList[1].vote_average }}
+              </span>
+
+            </div>
+
+            <h2 class="mt-2 line-clamp-2 text-xl font-semibold leading-tight">
+              {{ MoviesDataList[1].name }}
+            </h2>
+
+            <p class="mt-2 line-clamp-3 text-[9px] leading-4 text-zinc-400">
+              {{ MoviesDataList[1].overview }}
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div
+          class="absolute right-[5%] top-[25%] z-10 h-64 w-38 rotate-[9deg] overflow-hidden rounded-2xl border border-white/10 bg-zinc-900 shadow-2xl transition-all duration-500 hover:z-30 hover:translate-y-4 hover:rotate-[3deg] hover:scale-105 hover:border-blue-500/40">
+
+          <img [src]="'https://image.tmdb.org/t/p/w500' + MoviesDataList[2].poster_path" [alt]="MoviesDataList[2].name"
+            class="absolute inset-0 h-full w-full object-cover opacity-80 transition duration-700 hover:scale-110" />
+
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+
+          <div class="absolute bottom-5 left-4 right-4">
+
+            <div class="flex items-center gap-2">
+
+              <span class="text-[8px] uppercase tracking-[.3em] text-blue-300">
+                03
+              </span>
+
+              <span class="text-[8px] text-zinc-400">
+                ★ {{ MoviesDataList[2].vote_average }}
+              </span>
+
+            </div>
+
+            <h2 class="mt-2 line-clamp-2 text-lg font-semibold leading-tight">
+              {{ MoviesDataList[2].name }}
+            </h2>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      }
+
+    </section>
+
+  </main>
+
+</div>

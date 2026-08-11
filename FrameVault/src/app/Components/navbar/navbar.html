@@ -1,0 +1,111 @@
+<nav class="fixed top-0 z-50 w-full border-b border-white/[0.06] bg-[#08090a]/85 backdrop-blur-xl">
+
+  <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 lg:px-8">
+
+    <a routerLink="/home" class="group flex items-center gap-3">
+
+      <div
+        class="relative grid size-10 place-items-center overflow-hidden rounded-xl border border-violet-500/20 bg-linear-to-br from-violet-500/15 to-blue-500/10 transition duration-500 group-hover:rotate-6 group-hover:border-violet-400/50"
+      >
+
+        <div
+          class="absolute size-6 rotate-45 rounded-lg border border-violet-400/50 transition duration-500 group-hover:rotate-90"
+        ></div>
+
+        <div
+          class="relative size-2.5 rounded-full bg-linear-to-br from-violet-400 to-blue-400 shadow-[0_0_15px_rgba(139,92,246,.8)]"
+        ></div>
+
+      </div>
+
+      <div class="flex flex-col leading-none">
+
+        <span class="text-xl font-bold tracking-[-.5px] text-zinc-100">
+          Frame<span class="text-violet-400">Vault</span>
+        </span>
+
+        <span class="mt-1 text-[7px] uppercase tracking-[.35em] text-zinc-600">
+          Movies & Objects
+        </span>
+
+      </div>
+
+    </a>
+
+
+    <ul class="flex items-center gap-5">
+
+      <li>
+        <a
+          routerLink="/home"
+          routerLinkActive="text-white"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="group relative flex items-center justify-center px-3 py-2 text-xs font-medium text-zinc-500 transition duration-300 hover:scale-105 hover:text-zinc-200"
+        >
+
+          <span
+            class="absolute left-1/2 top-1/2 size-14 -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-500/0 blur-xl transition-all duration-500 group-[.text-white]:bg-violet-500/20"
+          ></span>
+
+          <span class="relative transition-transform duration-300 group-[.text-white]:scale-110">
+            Home
+          </span>
+
+          <span
+            class="absolute bottom-0 left-1/2 size-1 -translate-x-1/2 rounded-full bg-violet-400 opacity-0 shadow-[0_0_10px_#8b5cf6] transition-all duration-300 group-[.text-white]:opacity-100"
+          ></span>
+
+        </a>
+      </li>
+
+
+      <li>
+        <a
+          routerLink="/products"
+          routerLinkActive="text-white"
+          class="group relative flex items-center justify-center px-3 py-2 text-xs font-medium text-zinc-500 transition duration-300 hover:scale-105 hover:text-zinc-200"
+        >
+
+          <span
+            class="absolute left-1/2 top-1/2 size-14 -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-500/0 blur-xl transition-all duration-500 group-[.text-white]:bg-violet-500/20"
+          ></span>
+
+          <span class="relative transition-transform duration-300 group-[.text-white]:scale-110">
+            Products
+          </span>
+
+          <span
+            class="absolute bottom-0 left-1/2 size-1 -translate-x-1/2 rounded-full bg-violet-400 opacity-0 shadow-[0_0_10px_#8b5cf6] transition-all duration-300 group-[.text-white]:opacity-100"
+          ></span>
+
+        </a>
+      </li>
+
+
+      <li>
+        <a
+          routerLink="/movies"
+          routerLinkActive="text-white"
+          class="group relative flex items-center justify-center px-3 py-2 text-xs font-medium text-zinc-500 transition duration-300 hover:scale-105 hover:text-zinc-200"
+        >
+
+          <span
+            class="absolute left-1/2 top-1/2 size-14 -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-500/0 blur-xl transition-all duration-500 group-[.text-white]:bg-violet-500/20"
+          ></span>
+
+          <span class="relative transition-transform duration-300 group-[.text-white]:scale-110">
+            Movies
+          </span>
+
+          <span
+            class="absolute bottom-0 left-1/2 size-1 -translate-x-1/2 rounded-full bg-violet-400 opacity-0 shadow-[0_0_10px_#8b5cf6] transition-all duration-300 group-[.text-white]:opacity-100"
+          ></span>
+
+        </a>
+      </li>
+
+    </ul>
+
+  </div>
+
+</nav>
